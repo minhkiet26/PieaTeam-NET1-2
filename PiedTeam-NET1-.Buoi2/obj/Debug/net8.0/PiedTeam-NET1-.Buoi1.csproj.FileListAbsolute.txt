@@ -1,0 +1,14 @@
+D:\Documents\PIEDTEAM-C#\PiedTeam-NET1-2\PiedTeam-NET1-.Buoi1\bin\Debug\net8.0\PiedTeam-NET1-.Buoi1.exe
+D:\Documents\PIEDTEAM-C#\PiedTeam-NET1-2\PiedTeam-NET1-.Buoi1\bin\Debug\net8.0\PiedTeam-NET1-.Buoi1.deps.json
+D:\Documents\PIEDTEAM-C#\PiedTeam-NET1-2\PiedTeam-NET1-.Buoi1\bin\Debug\net8.0\PiedTeam-NET1-.Buoi1.runtimeconfig.json
+D:\Documents\PIEDTEAM-C#\PiedTeam-NET1-2\PiedTeam-NET1-.Buoi1\bin\Debug\net8.0\PiedTeam-NET1-.Buoi1.dll
+D:\Documents\PIEDTEAM-C#\PiedTeam-NET1-2\PiedTeam-NET1-.Buoi1\bin\Debug\net8.0\PiedTeam-NET1-.Buoi1.pdb
+D:\Documents\PIEDTEAM-C#\PiedTeam-NET1-2\PiedTeam-NET1-.Buoi1\obj\Debug\net8.0\PiedTeam-NET1-.Buoi1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Documents\PIEDTEAM-C#\PiedTeam-NET1-2\PiedTeam-NET1-.Buoi1\obj\Debug\net8.0\PiedTeam-NET1-.Buoi1.AssemblyInfoInputs.cache
+D:\Documents\PIEDTEAM-C#\PiedTeam-NET1-2\PiedTeam-NET1-.Buoi1\obj\Debug\net8.0\PiedTeam-NET1-.Buoi1.AssemblyInfo.cs
+D:\Documents\PIEDTEAM-C#\PiedTeam-NET1-2\PiedTeam-NET1-.Buoi1\obj\Debug\net8.0\PiedTeam-NET1-.Buoi1.csproj.CoreCompileInputs.cache
+D:\Documents\PIEDTEAM-C#\PiedTeam-NET1-2\PiedTeam-NET1-.Buoi1\obj\Debug\net8.0\PiedTeam-NET1-.Buoi1.dll
+D:\Documents\PIEDTEAM-C#\PiedTeam-NET1-2\PiedTeam-NET1-.Buoi1\obj\Debug\net8.0\refint\PiedTeam-NET1-.Buoi1.dll
+D:\Documents\PIEDTEAM-C#\PiedTeam-NET1-2\PiedTeam-NET1-.Buoi1\obj\Debug\net8.0\PiedTeam-NET1-.Buoi1.pdb
+D:\Documents\PIEDTEAM-C#\PiedTeam-NET1-2\PiedTeam-NET1-.Buoi1\obj\Debug\net8.0\PiedTeam-NET1-.Buoi1.genruntimeconfig.cache
+D:\Documents\PIEDTEAM-C#\PiedTeam-NET1-2\PiedTeam-NET1-.Buoi1\obj\Debug\net8.0\ref\PiedTeam-NET1-.Buoi1.dll

@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PiedTeam-NET1-.Buoi2", "PiedTeam-NET1-.Buoi2\PiedTeam-NET1-.Buoi2.csproj", "{56FA8E67-ABAC-49DA-B2CB-6DAB83A7C298}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PiedTeam-NET1.Buoi3", "PiedTeam-NET1.Buoi3\PiedTeam-NET1.Buoi3.csproj", "{1D43A6A7-E5F0-4476-800C-A2012E03756E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PiedTeam-NET1.Buoi3.1", "PiedTeam-NET1.Buoi3.1\PiedTeam-NET1.Buoi3.1.csproj", "{5A4A2633-96BF-4490-BC5A-53F0BACA246B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{56FA8E67-ABAC-49DA-B2CB-6DAB83A7C298}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{56FA8E67-ABAC-49DA-B2CB-6DAB83A7C298}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{56FA8E67-ABAC-49DA-B2CB-6DAB83A7C298}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{56FA8E67-ABAC-49DA-B2CB-6DAB83A7C298}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1D43A6A7-E5F0-4476-800C-A2012E03756E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1D43A6A7-E5F0-4476-800C-A2012E03756E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1D43A6A7-E5F0-4476-800C-A2012E03756E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1D43A6A7-E5F0-4476-800C-A2012E03756E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5A4A2633-96BF-4490-BC5A-53F0BACA246B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A4A2633-96BF-4490-BC5A-53F0BACA246B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5A4A2633-96BF-4490-BC5A-53F0BACA246B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5A4A2633-96BF-4490-BC5A-53F0BACA246B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
