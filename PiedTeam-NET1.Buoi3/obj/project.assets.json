@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Documents\\PIEDTEAM-C#\\PiedTeam-NET1-2\\PiedTeam-NET1.Buoi3\\PiedTeam-NET1.Buoi3.csproj",
+      "projectUniqueName": "D:\\Documents\\PieadTeam-.NET1\\PiedTeam-NET1-2\\PiedTeam-NET1.Buoi3\\PiedTeam-NET1.Buoi3.csproj",
       "projectName": "PiedTeam-NET1.Buoi3",
-      "projectPath": "D:\\Documents\\PIEDTEAM-C#\\PiedTeam-NET1-2\\PiedTeam-NET1.Buoi3\\PiedTeam-NET1.Buoi3.csproj",
+      "projectPath": "D:\\Documents\\PieadTeam-.NET1\\PiedTeam-NET1-2\\PiedTeam-NET1.Buoi3\\PiedTeam-NET1.Buoi3.csproj",
       "packagesPath": "C:\\Users\\ACER\\.nuget\\packages\\",
-      "outputPath": "D:\\Documents\\PIEDTEAM-C#\\PiedTeam-NET1-2\\PiedTeam-NET1.Buoi3\\obj\\",
+      "outputPath": "D:\\Documents\\PieadTeam-.NET1\\PiedTeam-NET1-2\\PiedTeam-NET1.Buoi3\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

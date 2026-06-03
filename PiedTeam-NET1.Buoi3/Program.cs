@@ -72,7 +72,7 @@
         }
         
         public void ShowProfide() => Console.WriteLine($"{Id} - {Name} - {Yob}");
-        //Khi mà viết pravite string Id { set; get; } nó sẽ làm
+        //Khi mà viết private string Id { set; get; } nó sẽ làm
         //private string _id;
         //nó sẽ viết 2 hàm get set bên dưới
         private string _id;
@@ -95,8 +95,8 @@
          //        
          //    3. Polymorphism (Đa hình)
          //        Đề cập đến khả năng thể hiện các Class và Action theo nhiều cách khác nhau
-         //        Ví dụ cá Interface, Abstract Class, Class thông qua việc Interface,
-         //            Hoặc Inheritance các ,ethod (Overide | Overload)
+         //        Ví dụ các Interface, Abstract Class, Class thông qua việc Interface,
+         //            Hoặc Inheritance các, method (Overide | Overload)
          //        Mỗi class sẽ thể hiện bản sắc riêng (Implement Method) của nó khi kế thừa hoặc implement
          //        Tính Đa Hình này là 1 tính chất CỰC KỲ CỰC KỲ CỰC KỲ QUAN TRONG trong việc hình thành,
          //            1 công nghệ cốt lõi của .NET (Dependency Injection)
@@ -104,7 +104,7 @@
          //    4. Abstraction (Trừu tượng)
          //        Biến những thứ phức tạp thành những thứ cơ bản mà không mất chất
          //        Ví dụ: 1 Học sinh thì có những tính chất mơ hồ như: tên, tuổi, năm sinh, các loại hành động
-         //            như là học. Việc chiow như thế nào, học như thế nào, thì từ từ tính. Thì những thứ phức
+         //            như là học. Việc chơi như thế nào, học như thế nào, thì từ từ tính. Thì những thứ phức
          //            tạp ở đây là những hành động cụ thể như là chơi như thế nào, rõ ràng cụ thể hơn.
          //        Chung quy lại học sinh chỉ có những hành động đơn giản hơn như là Chơi và Học (Abstract Method)
 

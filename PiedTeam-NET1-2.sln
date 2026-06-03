@@ -6,6 +6,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PiedTeam-NET1.Buoi3", "Pied
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PiedTeam-NET1.Buoi3.1", "PiedTeam-NET1.Buoi3.1\PiedTeam-NET1.Buoi3.1.csproj", "{5A4A2633-96BF-4490-BC5A-53F0BACA246B}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PiedTeam-NET1.Buoi4", "PiedTeam-NET1.Buoi4\PiedTeam-NET1.Buoi4.csproj", "{B7F1A3D0-0A92-4106-9571-CDC16B7F426C}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -24,5 +26,9 @@ Global
 		{5A4A2633-96BF-4490-BC5A-53F0BACA246B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{5A4A2633-96BF-4490-BC5A-53F0BACA246B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{5A4A2633-96BF-4490-BC5A-53F0BACA246B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B7F1A3D0-0A92-4106-9571-CDC16B7F426C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B7F1A3D0-0A92-4106-9571-CDC16B7F426C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B7F1A3D0-0A92-4106-9571-CDC16B7F426C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B7F1A3D0-0A92-4106-9571-CDC16B7F426C}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

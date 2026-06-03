@@ -141,8 +141,8 @@
                 {
                     return 1;
                 }
-                
-                int sum = 0;
+
+                int sum = 1;
                 TotalCount(out sum, 10);
                 Console.WriteLine("Total count from 1 to 10 = " + sum);
                 

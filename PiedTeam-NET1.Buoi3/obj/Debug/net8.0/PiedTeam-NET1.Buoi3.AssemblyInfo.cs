@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PiedTeam-NET1.Buoi3")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f415e7674bc16b077631e572a39f38f96a9b40c8")]
 [assembly: System.Reflection.AssemblyProductAttribute("PiedTeam-NET1.Buoi3")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PiedTeam-NET1.Buoi3")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
